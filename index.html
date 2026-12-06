@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>A8 Vinculum 3.5 · Preset editor, waveform designer and MPE for Assimil8or</title>
+<meta name="description" content="Download A8 Vinculum 3.5 for Apple silicon Macs running macOS 15 (Sequoia) or later. Edit samples, browse 4,358 waveforms, play polyphonic MIDI and MPE, and transfer presets to the SD card.">
+<link rel="icon" href="assets/app-icon.png">
+<script src="assets/appearance.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/tour.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#top"><img src="assets/app-icon.png" width="30" height="30" alt="">A8 Vinculum</a>
+    <nav class="mast-nav" aria-label="Page sections"><a href="#designer">Waveforms</a><a href="#poly">Polyphony</a><a href="#mpe">MIDI &amp; MPE</a><a href="#editor">Samples</a><a href="#banks">Banks</a><a href="guide/index.html">Guide</a><a href="#release">Download</a></nav>
+    <div class="mast-tools">
+      <details class="projects"><summary>Other projects</summary><ul>
+        <li><a href="https://vwal.github.io/assimil8or-patcher/">Assimil8or firmware</a></li>
+        <li><a href="https://vwal.github.io/morphagene-patcher/">Morphagene mod</a></li>
+        <li><a href="https://vwal.github.io/seal-eggs-redux/">Seal Eggs Redux</a></li>
+        <li><a href="https://vwal.github.io/bitbox-mkii-patcher/">Bitbox MkII mod</a></li>
+        <li><a href="https://vwal.github.io/helical-cuh-patcher/">Helical + CUH mod</a></li>
+      </ul></details>
+      <button class="theme" type="button" hidden aria-label="Night mode" aria-pressed="false" title="Switch appearance"><span aria-hidden="true">◐</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="kicker hero-kicker">For the Rossum Electro-Music Assimil8or</p>
+      <h1 id="title"><span class="overbar">A8</span> Vinculum</h1>
+      <p class="hero-intro">Build and play Assimil8or instruments on your Mac.</p>
+      <p class="hero-text">Start with your own samples or one of 4,358 built-in single-cycle waveforms. Edit a preset, play up to eight voices over MIDI and shape each note independently with MPE. Take the finished instrument to your rack on an SD card.</p>
+      <div class="hero-actions"><a class="button primary mac-download" href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.0/A8-Vinculum-3.5.0-macOS-arm64-notarized.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a><a class="hero-release" href="guide/index.html">Read the user guide →</a></div>
+      <a class="availability" href="#release">Apple silicon <span class="mid-dot">·</span> macOS 15 (Sequoia) or later</a>
+    </div>
+    <figure class="hero-figure">
+      <div class="instrument">
+        <div class="scope-title"><span>Waveform Designer</span><span>Layer Bank</span></div>
+        <a class="image-link scope-link" href="assets/captures/scope.webp" data-view data-caption="Waveform Designer · expanded source waveform" aria-label="Enlarge the Layer Bank source waveform"><img src="assets/captures/scope-crop.webp" width="2016" height="800" alt="Seven colored waveforms from the Copper Choir layer bank, overlaid on a shared amplitude grid"></a>
+        <div class="instrument-foot"><span>Copper Choir · 7 voices</span><a href="#designer">Explore Waveform Designer</a></div>
+      </div>
+    </figure>
+  </div>
+</section>
+<section class="section designer" id="designer" aria-labelledby="designer-title">
+  <div class="wrap">
+    <div class="designer-layout">
+      <div class="designer-copy">
+        <p class="kicker">Waveform Designer</p>
+        <h2 id="designer-title">Find a wave by sight or by ear</h2>
+        <p>The Adventure Kid Waveforms library lives inside Vinculum. Search by name, browse by shape and bookmark favorites. With library audition on, use the arrow keys to listen as you move.</p>
+        <p>Compare waves at the same note, or hear each one through your current Shape &amp; Character settings. Pick one to bring it into the Designer, import your own cycle or start from a basic shape.</p>
+        <a class="detail-link" href="guide/index.html#library">Explore the waveform library →</a>
+      </div>
+      <div class="tour gallery">
+        <div class="tour-controls" role="tablist" aria-label="Waveform Designer views" hidden>
+          <button role="tab" id="tab-library" aria-controls="panel-library" aria-selected="true">Library</button>
+          <button role="tab" id="tab-cycle" aria-controls="panel-cycle" aria-selected="false">Audio Cycle</button>
+          <button role="tab" id="tab-layers" aria-controls="panel-layers" aria-selected="false">Layer Bank</button>
+          <button role="tab" id="tab-cv" aria-controls="panel-cv" aria-selected="false">CV</button>
+        </div>
+        <figure class="designer-figure" id="panel-library"><a class="capture" title="Open full capture" data-view data-caption="Adventure Kid Waveforms · library audition" href="guide/assets/waveform-library-audition.webp"><span class="window"><img loading="eager" width="960" height="572" src="guide/assets/waveform-library-audition.webp" alt="Waveform tiles with bookmarks, transpose, stereo source and live library audition"></span><span class="enlarge">Enlarge view</span></a><figcaption>4,358 waves by Kristoffer Ekstrand / Adventure Kid, released under CC0 1.0. The library works offline.</figcaption></figure>
+        <figure class="designer-figure" id="panel-cycle"><a class="capture" title="Open full capture" data-view data-caption="Waveform Designer · Audio Cycle" href="guide/assets/waveform-workspace-audio.webp"><span class="window"><img loading="lazy" width="1117" height="720" src="guide/assets/waveform-workspace-audio.webp" alt="Single-cycle editor with source graph, live audition, shaping, polarity and playback controls"></span><span class="enlarge">Enlarge view</span></a><figcaption>Tap Space to listen while you edit. Start fresh with Init, or step back through changes with Undo. Save the design as a separate package or assign it straight to a preset.</figcaption></figure>
+        <figure class="designer-figure" id="panel-layers"><a class="capture" title="Open full capture" data-view data-caption="Waveform Designer · Layer Bank" href="guide/assets/waveform-workspace-note.webp"><span class="window"><img loading="lazy" width="1160" height="800" src="guide/assets/waveform-workspace-note.webp" alt="A layered waveform with F sharp selected and matching octave shortcuts"></span><span class="enlarge">Enlarge view</span></a><figcaption>Each layer gets its own channel. One trigger plays the stack. For separate notes on different keys, use a <a href="#poly">poly group</a>.</figcaption></figure>
+        <figure class="designer-figure" id="panel-cv"><a class="capture" title="Open full capture" data-view data-caption="Waveform Designer · CV modulation" href="guide/assets/waveform-workspace-cv.webp"><span class="window"><img loading="lazy" width="1160" height="800" src="guide/assets/waveform-workspace-cv.webp" alt="Envelope design showing timing and output polarity controls"></span><span class="enlarge">Enlarge view</span></a><figcaption>Set duration in time or beats. Export modulation to a dedicated channel and verify the level at its individual output before patching.</figcaption></figure>
+      </div>
+    </div>
+    <div class="audition-features">
+      <article><h3>Shape and tune a cycle</h3><p>Change symmetry, harmonics, drive and fold as you listen. <a class="example" data-view data-caption="Waveform Designer · note and octave selection" data-alt="Waveform Designer · note and octave selection" href="guide/assets/waveform-workspace-note.webp">Choose any note</a>, jump by octaves or tune freely using the Hz and cents display. Check peak, DC, clipping and the join at the cycle boundary.</p></article>
+      <article><h3>Stack a layer bank</h3><p><a class="example" data-view data-caption="Waveform Designer · layer bank" data-alt="Waveform Designer · layer bank" href="guide/assets/waveform-workspace-spread-controls-compact.webp">Layer up to eight channels</a> on one trigger. Spread detune, phase and pan, then adjust individual voices. Generate &amp; Assign writes the WAVs and keeps an editable recipe. Recall the whole design from any layer.</p></article>
+      <article><h3>Draw modulation</h3><p><a class="example" data-view data-caption="Waveform Designer · drawn CV curve" data-alt="Waveform Designer · drawn CV curve" href="guide/assets/waveform-workspace-drawing.webp">Draw a curve</a>, set steps and glide, or build envelopes and repeatable random patterns. Match the duration to a sample, loop or beat. Tagged CV files stay out of speaker audition. Use <a href="guide/index.html#test-output">Test output</a> to check the module’s individual outputs.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section poly" id="poly" aria-labelledby="poly-title">
+  <div class="wrap">
+    <p class="kicker">Polyphonic instruments</p>
+    <h2 id="poly-title">Play a chord from a single cycle</h2>
+    <p class="section-intro">Turn a sustained sound into a group of up to eight mono voices or four stereo pairs. New notes rotate through available voices. Give the bass three voices and the lead five, or use all eight for one instrument. Try it on the Mac, then use <a href="#firmware">custom firmware 3.04+c2</a> for group playback on A8.</p>
+    <div class="tour">
+      <div class="tour-controls" role="tablist" aria-label="Polyphonic instruments" hidden>
+        <button role="tab" id="tab-groups" aria-controls="panel-groups" aria-selected="true">Poly groups</button>
+        <button role="tab" id="tab-overrides" aria-controls="panel-overrides" aria-selected="false">Voice overrides</button>
+        <button role="tab" id="tab-octaves" aria-controls="panel-octaves" aria-selected="false">Octave banks</button>
+        <button role="tab" id="tab-ranges" aria-controls="panel-ranges" aria-selected="false">Key ranges</button>
+        <button role="tab" id="tab-analog" aria-controls="panel-analog" aria-selected="false">Analog CV</button>
+      </div>
+      <article class="slide" id="panel-groups">
+        <a class="capture" title="Open full capture" data-view data-caption="Polyphonic instruments · Poly groups" href="guide/assets/poly-variation.webp"><span class="window"><img loading="lazy" width="1410" height="1059" src="guide/assets/poly-variation.webp" alt="Four linked voices with playable key limits, trim and individual detune, pan and level offsets"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Shape the whole group</h3><p>Edit the master to change every linked voice. Spread tuning, pan and level for a slightly different character on each strike. Group trim leaves room for the loudest chord.</p><p>Let release tails finish, or enable voice stealing to reuse the oldest releasing voice first when the group fills up.</p><a class="detail-link" href="guide/index.html#groups">Build a poly group →</a></div>
+      </article>
+      <article class="slide" id="panel-overrides">
+        <a class="capture" title="Open full capture" data-view data-caption="Polyphonic instruments · Voice overrides" href="guide/assets/poly-overrides.webp"><span class="window"><img loading="lazy" width="1410" height="1059" src="guide/assets/poly-overrides.webp" alt="Local exceptions for one member, including its pitch and envelope settings"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Keep a difference you like</h3><p>Darken the third voice or give it a slower attack. That field stays local while other settings continue to follow the master.</p><p>Inspect the exceptions on each member. Restore a single field, a section or the entire voice whenever you like.</p><a class="detail-link" href="guide/index.html#overrides">Link and unlink settings →</a></div>
+      </article>
+      <article class="slide" id="panel-octaves">
+        <a class="capture" title="Open full capture" data-view data-caption="Polyphonic instruments · Octave banks" href="guide/assets/octave-bank-wide.webp"><span class="window"><img loading="lazy" width="1080" height="582" src="guide/assets/octave-bank-wide.webp" alt="Wide octave bank preview showing the source register, pitch, selection voltages and destination zones"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Keep the high notes clear</h3><p>Generate tuned, band-limited versions of a single cycle. Normal banks place centers an octave apart. Wide banks space them two octaves apart for more range per zone.</p><p>Build up, down or both ways. Match the Designer pitch or preserve existing tuning. With tracking on, each note selects the nearest register and keeps it through bends.</p><a class="detail-link" href="guide/index.html#octaves">Generate an octave bank →</a></div>
+      </article>
+      <article class="slide" id="panel-ranges">
+        <a class="capture" title="Open full capture" data-view data-caption="Polyphonic instruments · Key ranges" href="guide/assets/key-ranges.webp"><span class="window"><img loading="lazy" width="730" height="612" src="guide/assets/key-ranges.webp" alt="Colored keyboard ranges with draggable splits and a first key for each sample zone"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Put the split where it sounds right</h3><p>Drag the boundary between two samples, reverse the zone order or space the splits evenly. Apply the map to one voice or the whole group.</p><p>Set separate playable limits for each group. Try bass through B3 and lead from C4, both listening on the same MIDI channel.</p><a class="detail-link" href="guide/index.html#ranges">Map samples across the keys →</a></div>
+      </article>
+      <article class="slide" id="panel-analog">
+        <a class="capture" title="Open full capture" data-view data-caption="Polyphonic instruments · Analog CV" href="guide/assets/poly-analog.webp"><span class="window"><img loading="lazy" width="1410" height="1059" src="guide/assets/poly-analog.webp" alt="Analog pitch input and master voice selection in Poly groups"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Take one pitch and gate to the rack</h3><p>With the 3.04+c2 firmware, a single 1 V/oct input and a gate at the master can play the group. Each strike captures pitch for the next voice. Earlier notes can keep fading while a new one starts.</p><p>Save the input, playable range and register tracking with the preset.</p><a class="detail-link" href="guide/index.html#analog">Patch a group on A8 →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section expression" id="mpe" aria-labelledby="mpe-title">
+  <div class="wrap">
+    <div class="expression-layout">
+      <div class="expression-copy">
+        <p class="kicker">MIDI &amp; MPE</p>
+        <h2 id="mpe-title">Bend one note.<br>Let the others ring.</h2>
+        <p>Play a single channel or a whole group from an ordinary MIDI keyboard. With MIDI Polyphonic Expression (MPE), each finger can bend pitch, swell a note with pressure and move the filter with slide.</p>
+        <p>Map release velocity with <a href="guide/index.html#lift">Lift to Release</a>. Lift slowly for a long fade and quickly for a short one, or reverse the response. Each note scales the release you set on its envelope.</p>
+        <a class="detail-link" href="guide/index.html#mpe">Set up per-note expression →</a>
+      </div>
+      <figure>
+        <a class="capture" title="Open full capture" data-view data-caption="MPE monitor · lower and upper zones" href="guide/assets/audition-dual-dark.webp"><span class="window" style="aspect-ratio:1560/885"><img loading="lazy" width="650" height="553" src="guide/assets/audition-dual-dark.webp" alt="Live monitor showing eight voices, two MPE managers and per-note bend, pressure, slide and lift" style="position:absolute;width:100.0000%;left:0.0000%;top:-49.7175%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <figcaption>Watch both zones in the MPE monitor. Follow each note from its incoming channel to the voice and sample zone that play it.</figcaption>
+      </figure>
+    </div>
+    <div class="audition-features">
+      <article><h3>Map MIDI to virtual CV</h3><p>Route velocity, key position, pressure, bend or learned CCs to a numbered input or to each voice independently. Set voltage limits, polarity, curve and smoothing. Route velocity to volume while note pitch selects the octave bank register. Try a fixed voltage or an LFO before patching cables. <a class="example" data-view data-caption="Audition controls · MIDI mapping" data-alt="Audition controls · MIDI mapping" href="guide/assets/audition-mapping-dark.webp">See MIDI mapping</a></p></article>
+      <article><h3>Start with your controller</h3><p>Quick setup offers Generic, Exquis, Osmose and LinnStrument starting points. Choose what velocity, pressure and slide control. Each group remembers its choices. Check the messages in the monitor, especially for the LinnStrument profile, which still awaits a hardware test. <a class="example" data-view data-caption="MPE controller setup · Osmose" data-alt="MPE controller setup · Osmose" href="guide/assets/osmose-setup.webp">See controller setup</a></p></article>
+      <article><h3>Play two keyboards</h3><p>Use lower and upper MPE zones together. Vinculum remembers two input ports and can mirror the second controller into the upper zone. For the single Locutus input, merge and route externally. <a href="guide/index.html#dual">Set up two controllers</a></p></article>
+    </div>
+  </div>
+</section>
+<section class="editor section" id="editor" aria-labelledby="editor-title">
+  <div class="wrap">
+    <p class="kicker">Samples &amp; presets</p>
+    <h2 id="editor-title">From one take to a playable kit</h2>
+    <p class="section-intro">Assign up to eight zones per channel. Slice a recording across zones, pair channels for stereo or fill a kit from your sample folders. Tap Space for an immediate hit. Hold it to hear whole samples in sequence or at random, with an adjustable gap. Shift-Space latches playback.</p>
+    <div class="tour">
+      <div class="tour-controls" role="tablist" aria-label="Sample editor" hidden>
+        <button role="tab" id="tab-playback" aria-controls="panel-playback" aria-selected="true">Loop editing</button>
+        <button role="tab" id="tab-fill" aria-controls="panel-fill" aria-selected="false">Fill zones</button>
+        <button role="tab" id="tab-variations" aria-controls="panel-variations" aria-selected="false">Variations</button>
+        <button role="tab" id="tab-pitch" aria-controls="panel-pitch" aria-selected="false">Pitch &amp; Speed</button>
+        <button role="tab" id="tab-envelope" aria-controls="panel-envelope" aria-selected="false">Envelope &amp; Tone</button>
+        <button role="tab" id="tab-eq" aria-controls="panel-eq" aria-selected="false">Filter &amp; EQ</button>
+        <button role="tab" id="tab-grain" aria-controls="panel-grain" aria-selected="false">Grain</button>
+        <button role="tab" id="tab-fx" aria-controls="panel-fx" aria-selected="false">Mix FX</button>
+      </div>
+      <article class="slide" id="panel-playback">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Loop editing" href="guide/assets/whole.webp"><span class="window" style="aspect-ratio:1110/935"><img loading="lazy" width="2340" height="2055" src="guide/assets/whole.webp" alt="Samples workspace with four zones, sample and loop boundaries, channel tabs and folder validation" style="position:absolute;width:140.5405%;left:-37.9279%;top:-25.2406%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Find the join by ear</h3><p>Zoom into a transient, nudge either edge to a zero crossing or match the opposite boundary. Trim with markers, or crop before the start, after the end or both and save a WAV.</p><p>Latch playback to move a Scrub loop by hand. ScrIn plays the attack first. Ping-pong reverses travel at the boundaries.</p><a class="detail-link" href="guide/index.html#seam">Find a clean loop join →</a></div>
+      </article>
+      <article class="slide" id="panel-fill">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Fill zones" href="guide/assets/fill.webp"><span class="window"><img loading="lazy" width="1143" height="804" src="guide/assets/fill.webp" alt="Folder picker with current samples, proposed assignments and a pin for each zone"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Keep the hits that fit</h3><p>Pick a folder of related sounds or draw across several folders and their subfolders. Preview the choices, pin the keepers and reroll the rest.</p><p>Existing and pinned sounds are excluded by default. Allow duplicates to reuse them deliberately. Vinculum remembers the folders for your next pass.</p><a class="detail-link" href="guide/index.html#fill">Fill a kit from folders →</a></div>
+      </article>
+      <article class="slide" id="panel-variations">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Variations" href="guide/assets/variations.webp"><span class="window"><img loading="lazy" width="963" height="768" src="guide/assets/variations.webp" alt="Three proposed zones share one sample, with different pitch offsets"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Give repeated hits some movement</h3><p>Turn one snare into several playable zones with small differences in pitch, level or both. They can all share the same WAV.</p><p>For existing material, randomize zone pitch or channel envelope times within limits you choose. Compare the proposed settings before applying them.</p><a class="detail-link" href="guide/index.html#randomize">Preview a random edit →</a></div>
+      </article>
+      <article class="slide" id="panel-pitch">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Pitch &amp;amp; Speed" href="guide/assets/pitch.webp"><span class="window" style="aspect-ratio:762/507"><img loading="lazy" width="2340" height="2055" src="guide/assets/pitch.webp" alt="Pitch, FM and playback speed controls" style="position:absolute;width:204.7244%;left:-56.8241%;top:-65.2860%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Keep the beat as pitch changes</h3><p>Play a melody on a drum loop. Fixed Speed keeps its duration steady. Follow Pitch lets its rate change with each note. Time Lock fits rhythmic material to a beat count and tempo source.</p><p>For close listening, slow the desktop audition separately and keep the pitch steady.</p><a class="detail-link" href="guide/index.html#speed">Explore Speed and Time Lock →</a></div>
+      </article>
+      <article class="slide" id="panel-envelope">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Envelope &amp;amp; Tone" href="guide/assets/tone.webp"><span class="window" style="aspect-ratio:762/507"><img loading="lazy" width="2340" height="2055" src="guide/assets/tone.webp" alt="Envelope graph, attack and release controls in the channel editor" style="position:absolute;width:204.7244%;left:-56.8241%;top:-65.2860%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Give each pass a contour</h3><p>Choose Native AR for gated playing or Triggered AHD for an independent attack, hold and decay. Repeat on each audio loop or at the end of the envelope.</p><p>Adjust digital character with bit depth, aliasing and phase modulation. Fade outgoing zones and choose whether a zone change restarts the attack.</p><a class="detail-link" href="guide/index.html#envelope">Shape an envelope →</a></div>
+      </article>
+      <article class="slide" id="panel-eq">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Filter &amp;amp; EQ" href="guide/assets/channel-parameters-760-page2-dark-eq.webp"><span class="window" style="aspect-ratio:1024/865"><img loading="lazy" width="1140" height="1080" src="guide/assets/channel-parameters-760-page2-dark-eq.webp" alt="EQ curve with draggable bands and channel or zone scope" style="position:absolute;width:152.3438%;left:0.0000%;top:0.0000%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Brighten one sample</h3><p>Set a filter and EQ for the whole channel. Override either one for a single zone. Drag a band to adjust its frequency and gain, then dial in its width.</p><p>Use a CV route to move the filter as you play. Compare the change through the same mix with Preview effects.</p><a class="detail-link" href="guide/index.html#eq">Edit the equalizer →</a></div>
+      </article>
+      <article class="slide" id="panel-grain">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Grain" href="guide/assets/grain.webp"><span class="window" style="aspect-ratio:762/507"><img loading="lazy" width="2340" height="2055" src="guide/assets/grain.webp" alt="Grain window with size, fade and skew handles" style="position:absolute;width:204.7244%;left:-56.8241%;top:-65.2860%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Stretch a hit into a texture</h3><p>Shape the grain window by dragging its handles. Scatter starts with Spray, shift the scan and introduce pitch or pan variation. Grain and Speed can work together on a channel or stereo pair.</p><p>Desktop poly audition can spread Grain across a whole group. On A8 it runs on one channel or pair.</p><a class="detail-link" href="guide/index.html#grain">Explore granular playback →</a></div>
+      </article>
+      <article class="slide" id="panel-fx">
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Mix FX" href="guide/assets/effects.webp"><span class="window" style="aspect-ratio:762/507"><img loading="lazy" width="2340" height="2055" src="guide/assets/effects.webp" alt="Mix FX channel compressor with routing controls" style="position:absolute;width:204.7244%;left:-56.8241%;top:-65.2860%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Leave space for the tail</h3><p>Set channel levels, pan, crossfades and compression. Send voices to shared reverb, chorus and tempo-synced ping-pong delay. Try Fog for a diffuse stereo tail and adjust its feedback by ear.</p><p>Check the shared mix compressor and compare Mix L/R with direct output. <a class="example" data-view data-caption="Mix FX · ping-pong delay and shared mix compressor" data-alt="Mix FX · ping-pong delay and shared mix compressor" href="guide/assets/delay-local-tempo.webp">See delay and compression</a></p><a class="detail-link" href="guide/index.html#effects">Choose a reverb or delay →</a></div>
+      </article>
+    </div>
+    <div class="audition-features">
+      <article><h3>Edit across channels</h3><p>Copy, clone or rearrange channels and zones. Move a stereo pair together, or collapse it to mono. Undo and redo preset edits. File changes such as overwriting a cropped WAV take effect separately.</p></article>
+      <article><h3>Know which file is playing</h3><p>Copy the full sample path, rename a copy for the A8 display or locate a missing file. Open a marked single cycle in the Designer to hear it at its register. <a href="guide/index.html#recall">Recall a recipe</a> to recover the original controls.</p></article>
+      <article><h3>Set your listening level</h3><p>Choose an audio output and turn the whole audition up or down independently of the preset. Auto-reduce can attenuate sustained DC and very low frequencies. Known CV files have speaker audition disabled.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section banks" id="banks" aria-labelledby="bank-title">
+  <div class="wrap designer-layout">
+    <div class="designer-copy">
+      <p class="kicker">Banks &amp; SD cards</p>
+      <h2 id="bank-title">Send just the changes</h2>
+      <dl class="modes">
+        <dt>Assemble a bank</dt><dd>Gather presets from several folders into numbered slots. Vinculum collects referenced WAVs, recipes and MIDI setups, resolves naming conflicts and checks memory. You can also exchange one preset as settings or a ZIP with samples.</dd>
+        <dt>Update an existing bank</dt><dd>Preview additions, replacements and unchanged files. If you only edited a filter, the update can be just one preset. Other slots and unused files stay in place.</dd>
+        <dt>Bring panel edits home</dt><dd>Save on A8 and reopen the card from the recent folders list. With shared presets, group links and local overrides survive a save on 3.04+c2. Back up those changes before replacing a slot. An update writes the entire selected preset.</dd>
+      </dl>
+      <a class="detail-link" href="guide/index.html#roundtrip">Move between Vinculum and A8 →</a>
+    </div>
+    <figure class="designer-figure">
+      <a class="capture" title="Open full capture" data-view data-caption="Save/Export Bank · update existing bank" href="guide/assets/realupdate.webp"><span class="window"><img loading="lazy" width="1443" height="1122" src="guide/assets/realupdate.webp" alt="Three saved presets selected for transfer, with editable destination slots and an existing bank folder chooser"></span><span class="enlarge">Enlarge view</span></a>
+      <figcaption>Choose which slots to send, then preview the transfer. The Samples workspace can also flag missing files, incompatible names and audio that needs conversion.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="release section" id="release" aria-labelledby="release-title">
+  <div class="wrap release-layout">
+    <div>
+      <p class="kicker">Download &amp; compatibility</p>
+      <h2 id="release-title">Vinculum 3.5<br>for Mac</h2>
+      <p class="mac-requirements">Requires a Mac with Apple silicon running macOS 15 (Sequoia) or later.</p>
+      <a class="button primary mac-download" href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.0/A8-Vinculum-3.5.0-macOS-arm64-notarized.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a>
+      <p class="download-details">Version 3.5.0 · ZIP · 12.5 MB<br>Signed and notarized · <a href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.0/A8-Vinculum-3.5.0-macOS-arm64-notarized.zip.sha256" download>SHA-256 checksum</a></p>
+      <div class="manual-links">
+        <h3>Vinculum user guide</h3>
+        <p>Search the illustrated guide online or download the 80-page print edition.</p>
+        <a class="button" href="guide/index.html">Read the guide</a>
+        <p><a href="guide/a8-vinculum-3.5-letter.pdf">US Letter PDF</a> &nbsp;·&nbsp; <a href="guide/a8-vinculum-3.5-a4.pdf">A4 PDF</a></p>
+      </div>
+    </div>
+    <dl class="release-data">
+      <dt>Installation</dt><dd>Unzip the download and drag A8 Vinculum into your Applications folder.</dd>
+      <dt>On the Mac</dt><dd>Design, edit and play over MIDI or MPE without connecting the module. Choose the interface scale and light or dark appearance.</dd>
+      <dt id="firmware">Stock Assimil8or</dt><dd>Edit standard presets, samples, loops, zones and Locutus setups. Designer audio exports as ordinary WAVs. Keep to standard settings for playback on stock firmware.</dd>
+      <dt>Custom 3.04+c1</dt><dd>Enable Extended functions for Scrub, Speed, Grain, Triggered AHD, filters, EQ, Mix FX and more. Use the legacy export when sending a newer shared preset to +c1.</dd>
+      <dt>Custom 3.04+c2</dt><dd>Use the <a href="guide/index.html#compatibility">shared preset format</a> for group links, voice allocation, note tracking, MIDI mappings, MPE and Lift on A8. Hardware MIDI needs Locutus. Check the <a href="https://vwal.github.io/assimil8or-patcher/">firmware page</a> for the matching release.</dd>
+      <dt>On the module</dt><dd>Transfer banks on the front SD card. Use <a href="guide/index.html#module">Module Preferences</a> for global settings on the rear boot card, including pickup, display and scrub behavior. Check final levels, timing and CV routing on A8.</dd>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner">
+  <div class="credits">
+    <div class="foot-name"><img src="assets/app-icon.png" alt="" width="26" height="26">A8 Vinculum</div>
+    <p>An independent editor based on Chris Roberts’ <a href="https://github.com/cpr2323/A8Manager">A8Manager</a>. Mix effects draw on <a href="https://github.com/brandon-tallent/assimil8or-extended-firmware">Brandon Tallent’s extended firmware</a>. Fog adapts Émilie Gillet’s Mutable Instruments Beads reverb.</p>
+    <p>The built-in <a href="https://www.adventurekid.se/akrt/waveforms/">Adventure Kid Waveforms</a> library is by Kristoffer Ekstrand / Adventure Kid (CC0 1.0).</p>
+    <p>Developed with AI assistance in code, testing and documentation.</p>
+    <p class="legal"><a href="credits/A8Manager.txt">A8Manager license</a><a href="credits/Audio-processing.txt">Mix FX &amp; Fog notices</a><a href="credits/IBM-Plex.txt">Font license</a></p>
+  </div>
+  <a class="coffee-button" href="https://www.buymeacoffee.com/vwal" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee — support vwal (opens in a new tab)">
+              <svg class="coffee-cup" viewBox="0 0 36 44" aria-hidden="true" focusable="false">
+                <path d="M7 12h22l-3 27H10z" fill="#ffffff" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M8 7h20l2 5H6z" fill="#ffffff" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M12 3h12l3 4H9z" fill="#000000"/>
+                <path d="M9 21h18l-1 10H10z" fill="#FFDD00" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span>Buy me a coffee</span>
+            </a>
+</div></footer>
+<dialog class="viewer" aria-labelledby="view-title"><div class="viewer-bar"><span id="view-title"></span><div><a class="original" href="guide/assets/whole.webp" target="_blank" rel="noopener">Original size</a><button class="close-view" type="button">Close</button></div></div><div class="viewer-area"><img class="view-image" alt=""></div></dialog>
+</body>
+</html>
