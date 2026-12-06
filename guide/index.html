@@ -15,7 +15,7 @@ figure{margin:1.5em auto;max-width:min(100%,var(--mw))}.frame{display:block;posi
 .layout{display:grid;grid-template-columns:310px minmax(0,1fr);margin:auto;max-width:1370px;scroll-margin-top:68px}
 nav{position:sticky;top:68px;height:calc(100dvh - 68px);overflow:auto;padding:0 20px 40px;background:var(--panel);border-inline:1px solid var(--line);font-size:14px;line-height:1.4;overscroll-behavior:contain}
 .find{position:sticky;top:0;background:var(--panel);padding:22px 0 12px;border-bottom:1px solid var(--line);margin-bottom:10px}.find label{font-weight:650}.find input{width:100%;margin:6px 0}.find span{font-size:13px;color:var(--sub)}
-nav h2{font-size:15px;letter-spacing:0;margin:21px 0 6px;color:var(--accent);line-height:1.32}nav a{display:block;padding:5px 6px;text-decoration:none;color:var(--fg)}nav a:hover,nav a[aria-current]{background:var(--tint);color:var(--accent)}nav small{display:none}
+nav h2{font-size:15px;letter-spacing:0;margin:21px 0 6px;color:var(--accent);line-height:1.32}nav a{display:block;padding:5px 6px;text-decoration:none;color:var(--fg)}nav a:hover,nav a[aria-current]{background:var(--tint);color:var(--accent)}nav a[aria-current]{box-shadow:inset 3px 0 var(--accent)}nav small{display:none}
 main{max-width:875px;width:100%;padding:0 clamp(20px,4vw,60px);margin:0 auto;min-width:0;overflow-wrap:anywhere}
 .lead,article{padding:3.4em 0;border-bottom:1px solid var(--line);scroll-margin-top:70px}.deck{font-size:1.25em;line-height:1.45;max-width:37em;color:var(--sub);margin-top:.6em}
 .downloads,.routes{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.downloads a{font-weight:650;background:var(--accent);color:var(--bg);padding:10px 16px;border-radius:7px;text-decoration:none}.downloads a:hover{filter:brightness(.9)}.routes{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.routes a{border-bottom:1px solid var(--line);padding:8px 0;text-decoration:none}.routes a:hover{text-decoration:underline}
@@ -141,7 +141,7 @@ try{dark=JSON.parse(localStorage.getItem('vinculum-guide-dark')??String(dark))}c
 function mode(){document.body.classList.toggle('dark',dark);theme.textContent=dark?'Light mode':'Dark mode'}
 mode();theme.hidden=false;theme.onclick=()=>{dark=!dark;mode();try{localStorage.setItem('vinculum-guide-dark',JSON.stringify(dark))}catch{}};
 function menu(on){nav.classList.toggle('open',on);browse.setAttribute('aria-expanded',String(on))}
-browse.onclick=()=>{menu(!nav.classList.contains('open'));if(nav.classList.contains('open'))search.focus()};
+browse.onclick=()=>{menu(!nav.classList.contains('open'));if(nav.classList.contains('open')){search.focus({preventScroll:true});followTopic(true)}};
 nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);browse.focus()}});
 $('.find').hidden=false;
@@ -149,10 +149,45 @@ const norm=s=>s.toLowerCase().replace(/[‐‑–—-]/g,' ').replace(/\s+/g,' '
 const items=[...nav.querySelectorAll('section a')].map(a=>[a,norm(a.closest('section').querySelector('h2').textContent+' '+$(a.hash).innerText)]);
 search.oninput=()=>{let q=norm(search.value).trim(),n=0;for(let [a,t] of items){a.hidden=!q.split(' ').every(w=>t.includes(w));if(!a.hidden)n++}
 for(let s of nav.querySelectorAll('section'))s.hidden=!s.querySelector('a:not([hidden])');
-$('#count').textContent=q?n+' matching topic'+(n===1?'':'s'):''};
+$('#count').textContent=q?n+' matching topic'+(n===1?'':'s'):'';followTopic(true)};
 search.onkeydown=e=>{if(e.key==='Enter')nav.querySelector('section a:not([hidden])')?.click()};
-function select(){for(let [a] of items){if(a.hash===location.hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}}
-select();addEventListener('hashchange',select);
+// Track the topic near the top of the reading pane without changing focus or history.
+const topics=items.map(([link])=>({link,article:$(link.hash)}));
+const intro=nav.querySelector('.intro'), mast=$('.mast'), find=nav.querySelector('.find');
+let current=null, pending=false;
+function followTopic(reveal=false){
+  const header=mast.getBoundingClientRect().bottom;
+  const line=header+Math.min(160,(innerHeight-header)*0.22);
+  let low=0,high=topics.length;
+  while(low<high){
+    const mid=(low+high)>>1;
+    if(topics[mid].article.getBoundingClientRect().top<=line)low=mid+1;
+    else high=mid;
+  }
+  // The final topic can be too short to reach the reading line.
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-1)low=topics.length;
+  const link=low?topics[low-1].link:intro;
+  if(link===current&&!reveal)return;
+  if(link!==current){
+    current?.removeAttribute('aria-current');
+    current=link;
+    current.setAttribute('aria-current','location');
+  }
+  if(!link.getClientRects().length)return;
+  // Scroll only the index, leaving room for the sticky search box.
+  const top=find.getBoundingClientRect().bottom, bottom=nav.getBoundingClientRect().bottom;
+  const row=link.getBoundingClientRect();
+  if(row.top<top || row.bottom>bottom)
+    nav.scrollTop+=(row.top+row.bottom-top-bottom)/2;
+}
+function trackScroll(){
+  if(pending)return;
+  pending=true;
+  requestAnimationFrame(()=>{pending=false;followTopic()});
+}
+addEventListener('scroll',trackScroll,{passive:true});
+for(const event of ['resize','pageshow','hashchange'])addEventListener(event,()=>followTopic(true));
+followTopic();
 function zoom(on){pic.classList.toggle('actual',on);$('#imageZoom').textContent=on?'Fit image':'Actual size';$('.viewer').scrollTo(0,0)}
 $('#imageZoom').onclick=()=>zoom(!pic.classList.contains('actual'));pic.onclick=$('#imageZoom').onclick;
 $('#close').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
