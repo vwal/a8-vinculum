@@ -186,6 +186,7 @@ code {font: .92em var(--mono)}
 .availability:hover {text-decoration:underline}
 .hero-actions .hero-release {font-size:1rem;color:#e9f3ed}
 .hero-intro {text-wrap:balance}
+.windows-note {margin-top:.3rem;color:#c1d1c6;font-size:.94rem;line-height:1.45}
 .hero-text {max-width:33rem}
 .window {display:block;position:relative;overflow:hidden}
 .capture img {display:block}
