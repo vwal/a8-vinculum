@@ -2,7 +2,7 @@
 
 A free preset editor, waveform designer and MIDI/MPE instrument for the Rossum Electro-Music Assimil8or.
 
-[Explore Vinculum](https://vwal.github.io/a8-vinculum/) · [Read the illustrated guide](https://vwal.github.io/a8-vinculum/guide/) · [All releases](https://github.com/vwal/a8-vinculum/releases)
+[Explore Vinculum](https://vwal.github.io/a8-vinculum/) · [Read the illustrated guide](https://vwal.github.io/a8-vinculum/guide/) · [All releases](https://github.com/vwal/a8-vinculum/releases) · [Privacy policy](https://vwal.github.io/a8-vinculum/privacy.html)
 
 ## Download for Mac
 

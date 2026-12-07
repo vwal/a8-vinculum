@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy policy · A8 Vinculum</title>
+<meta name="description" content="How A8 Vinculum for Windows and macOS handles samples, presets, MIDI, preferences and diagnostic logs, and how to manage your data.">
+<link rel="icon" href="assets/app-icon.png">
+<script src="assets/appearance.js"></script>
+<link rel="stylesheet" href="assets/site.css?v=windows-note">
+<style>
+  .mast-inner {justify-content:space-between}
+  article {max-width:44rem; margin:clamp(2rem,6vw,4.5rem) auto; color:var(--text); overflow-wrap:anywhere}
+  h1,h2,strong {color:var(--ink)}
+  h1 {font-size:clamp(2.3rem,6vw,4.2rem); letter-spacing:-.04em; white-space:normal}
+  h2 {font-size:1.45rem; letter-spacing:-.025em; line-height:1.25; margin-top:2rem}
+  article p,li+li {margin-top:.7rem}
+  article ul {padding-left:1.25rem}
+  article .date {color:var(--quiet); font-size:.93rem}
+  .summary {background:var(--tint); border-left:3px solid var(--accent); padding:1rem 1.2rem; margin-top:1.6rem; font-size:1.1rem; color:var(--ink)}
+  code {font: .9em/1.6 var(--mono)}
+  .footer nav {display:flex; flex-wrap:wrap; gap:.5rem 1.5rem}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="index.html"><img src="assets/app-icon.png" width="30" height="30" alt="">A8 Vinculum</a>
+    <button class="theme" type="button" hidden aria-label="Night mode" aria-pressed="false" title="Switch appearance"><span aria-hidden="true">◐</span></button>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <article aria-labelledby="title">
+    <p class="kicker">A8 Vinculum · Windows and macOS</p>
+    <h1 id="title">Privacy policy</h1>
+    <p class="date">Last updated <time datetime="2026-12-07">December 7, 2026</time> · Ville Walveranta (Microsoft Store publisher <strong>vwal</strong>)</p>
+    <p class="summary">A8 Vinculum works offline and requires no Vinculum account. It processes your audio and MIDI on your computer. The app sends no samples, presets, performance data or diagnostics to the developer. It has no advertising, tracking or usage analytics. The developer does not sell your personal information.</p>
+
+    <h2>What the app uses</h2>
+    <p><strong>Samples and projects.</strong> Vinculum scans the folders you open to find, display and check samples and presets. It reads and writes files for editing, playback, imports, exports, backups and SD card transfers. These files can contain personal recordings, names or paths. Vinculum plays audio through your selected output and does not record your microphone.</p>
+    <p><strong>Optional MIDI input.</strong> If you select a MIDI input, Vinculum uses notes, pressure and other controller messages for live playback and monitoring. You can deselect the input at any time. The app can remember device selections and save mappings with your presets.</p>
+    <p><strong>Preferences and diagnostics.</strong> Vinculum keeps local settings such as recent folders, audio devices and waveform bookmarks. A local diagnostic log helps identify faults. It can include app and operating system versions, hardware details, file paths and crash information. A path may reveal your computer account name.</p>
+
+    <h2>How to manage your data</h2>
+    <p>Access to local files depends on your computer’s account permissions and storage security. Choose a private folder for sensitive material. Anyone with access to a shared folder or SD card may be able to read its contents. Cloud and backup services can sync files in folders they manage. If you copy a sample path, your system clipboard may share it across devices.</p>
+    <p>You can inspect, move or delete your projects in Finder or File Explorer. Saved projects, exports and backups can remain after you uninstall the app. Manage copies on cards and synced devices separately.</p>
+    <p>Use <strong>Clear recent folders</strong> in the root folder menu to remove the history. The current folder remains selected. Preferences persist between sessions, and older log entries may be trimmed.</p>
+    <p>To inspect or remove local settings or diagnostics, quit Vinculum first. Look for <code>app.properties</code> (preferences) and <code>DebugLog</code> (diagnostics) in the following locations.</p>
+    <ul>
+      <li><strong>macOS</strong><br><code>~/Library/galagzee/A8 Vinculum-UI-Preview/</code></li>
+      <li><strong>Windows</strong><br><code>%APPDATA%\galagzee\A8 Vinculum-UI-Preview\</code><br>Windows may redirect these files to the Store package’s per-user data folder.</li>
+    </ul>
+    <p>Remove only the files you intend to clear. The folder may also contain your work. Vinculum can recreate the log and settings on launch. If preferences are missing, it can import earlier Vinculum or A8 Manager settings from the local <code>OmOhmProductions</code> folder.</p>
+
+    <h2>Downloads and this website</h2>
+    <p>Your operating system or app store may process installation, update and crash information under its own settings and policies. See the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a> and <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a>. You can review diagnostic sharing in your system settings.</p>
+    <p>This website and its guide remember your appearance choice in your browser. Clear site data to forget it. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> hosts the site and logs visitor IP addresses for security. GitHub also hosts downloads and public issues. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. External sites such as Buy Me a Coffee have their own privacy policies.</p>
+
+    <h2 id="contact">Privacy questions and support</h2>
+    <p>Contact Ville Walveranta through <a href="https://github.com/vwal/a8-vinculum/issues">A8 Vinculum on GitHub Issues</a>. The developer cannot retrieve files from your computer and uses information you choose to provide to answer your request or investigate a problem. You can also ask there for help accessing, correcting or removing information you have shared.</p>
+    <p><strong>Issues are public.</strong> Your GitHub username, messages and attachments may remain visible. Leave out personal details, private recordings and unedited logs. If a request needs confidential information, ask for a private way to follow up before sharing it.</p>
+  </article>
+</main>
+<footer class="footer">
+  <nav class="wrap" aria-label="More about Vinculum"><a href="index.html">← A8 Vinculum</a><a href="guide/index.html">User guide</a><a href="#top">Back to top</a></nav>
+</footer>
+</body>
+</html>
