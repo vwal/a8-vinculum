@@ -8,17 +8,21 @@ A free preset editor, waveform designer and MIDI/MPE instrument for the Rossum E
 
 **[A8 Vinculum 3.5.1 for Apple silicon](https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip)** · [SHA-256 checksum](https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip.sha256)
 
-Requires macOS 15 (Sequoia) or later. Unzip the download and drag **A8 Vinculum** into Applications. The app is Developer ID signed and notarized by Apple. **Windows version coming soon.**
+Requires macOS 15 (Sequoia) or later. Unzip the download and drag **A8 Vinculum** into Applications. The app is Developer ID signed and notarized by Apple.
+
+## Download for Windows
+
+**[Get A8 Vinculum for Windows from the Microsoft Store](https://apps.microsoft.com/store/detail/9MTRXPTQW3KV?cid=DevShareMCLPCS)** · Windows 11 x64
 
 ## [New in 3.5.1](https://github.com/vwal/a8-vinculum/releases/tag/v3.5.1)
 
-Tune a channel by [source and target note](https://vwal.github.io/a8-vinculum/guide/#sample-tuning), audition the four [Loop Boundaries modes](https://vwal.github.io/a8-vinculum/guide/#loop-boundaries) from Assimil8or 3.04+c3 and use [Command+Return](https://vwal.github.io/a8-vinculum/guide/#loop-shortcut) to start, release or stop a loop. This release also fixes a crash when quitting during loop playback and improves held-button and keyboard handling.
+Tune a channel by [source and target note](https://vwal.github.io/a8-vinculum/guide/#sample-tuning), audition the four [Loop Boundaries modes](https://vwal.github.io/a8-vinculum/guide/#loop-boundaries) from Assimil8or 3.04+c3 and use [Command+Return on Mac or Alt+Enter on Windows](https://vwal.github.io/a8-vinculum/guide/#loop-shortcut) to start, release or stop a loop. This release also fixes a crash when quitting during loop playback and improves held-button and keyboard handling.
 
 ## What you can do with Vinculum
 
 - Edit samples, loops, zones and presets. Fill zones from folders, audition variations and preview changes before updating an existing SD card bank.
 - Design single-cycle audio and CV waveforms, browse 4,358 Adventure Kid waveforms and generate tuned octave banks.
-- Build polyphonic instruments with key splits, voice variation and MIDI or MPE expression. Play them on your Mac without connecting the module.
+- Build polyphonic instruments with key splits, voice variation and MIDI or MPE expression. Play them on your computer without connecting the module.
 
 Vinculum supports standard Assimil8or presets. For poly groups, octave tracking, MPE and the four Loop Boundaries modes on the module, see [Assimil8or custom firmware 3.04+c3](https://vwal.github.io/assimil8or-patcher/).
 
@@ -28,7 +32,7 @@ Vinculum supports standard Assimil8or presets. For poly groups, octave tracking,
 
 ## About this repository
 
-This repository contains the public website and documentation. GitHub’s automatic source archives contain those files. To install Vinculum, download the application ZIP above.
+This repository contains the public website and documentation. GitHub’s automatic source archives contain those files. To install Vinculum, use the Mac ZIP or the Microsoft Store link above.
 
 A8 Vinculum is an independent project based on Chris Roberts’ [A8 Manager](https://github.com/cpr2323/A8Manager) and [oolib](https://github.com/cpr2323/oolib). Mix effects draw on [Brandon Tallent’s firmware](https://github.com/brandon-tallent/assimil8or-extended-firmware). Fog adapts Émilie Gillet’s Beads reverb. The [Adventure Kid Waveforms](https://www.adventurekid.se/akrt/waveforms/) are by Kristoffer Ekstrand and released under CC0 1.0.
 
