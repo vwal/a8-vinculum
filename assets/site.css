@@ -184,6 +184,9 @@ code {font: .92em var(--mono)}
 .mast-nav a,.projects summary {white-space:nowrap}
 .availability {display:inline-block;margin-top:1.2rem;color:#c1d1c6;font: .84rem/1.5 var(--mono);text-decoration:none}
 .availability:hover {text-decoration:underline}
+.firmware-note {max-width:33rem;margin-top:1.1rem;color:#d1e2d6;font-size:.96rem;line-height:1.5}
+.firmware-note a {color:#85e7b6;font-weight:600}
+.firmware-note a:hover {color:#fff}
 .hero-actions .hero-release {font-size:1rem;color:#e9f3ed}
 .hero-intro {text-wrap:balance}
 .windows-note {margin-top:.3rem;color:#c1d1c6;font-size:.94rem;line-height:1.45}
