@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>A8 Vinculum 3.5 · Preset editor, waveform designer and MPE for Assimil8or</title>
-<meta name="description" content="Download A8 Vinculum 3.5 for Apple silicon Macs running macOS 15 (Sequoia) or later. Edit samples, browse 4,358 waveforms, play polyphonic MIDI and MPE, and transfer presets to the SD card.">
+<title>A8 Vinculum 3.5.1 · Preset editor, waveform designer and MPE for Assimil8or</title>
+<meta name="description" content="Download A8 Vinculum 3.5.1 for Apple silicon Macs running macOS 15 (Sequoia) or later. Edit samples, browse 4,358 waveforms, play polyphonic MIDI and MPE, and transfer presets to the SD card.">
 <link rel="icon" href="assets/app-icon.png">
 <script src="assets/appearance.js"></script>
 <link rel="stylesheet" href="assets/site.css?v=windows-note">
@@ -38,7 +38,7 @@
       <p class="hero-intro">Build and play Assimil8or instruments on your Mac.</p>
       <p class="windows-note">(Windows version coming soon.)</p>
       <p class="hero-text">Start with your own samples or one of 4,358 built-in single-cycle waveforms. Edit a preset, play up to eight voices over MIDI and shape each note independently with MPE. Take the finished instrument to your rack on an SD card.</p>
-      <div class="hero-actions"><a class="button primary mac-download" href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.0/A8-Vinculum-3.5.0-macOS-arm64-notarized.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a><a class="hero-release" href="guide/index.html">Read the user guide →</a></div>
+      <div class="hero-actions"><a class="button primary mac-download" href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download 3.5.1 for Mac</a><a class="hero-release" href="guide/index.html">Read the user guide →</a></div>
       <a class="availability" href="#release">Apple silicon <span class="mid-dot">·</span> macOS 15 (Sequoia) or later</a>
     </div>
     <figure class="hero-figure">
@@ -111,7 +111,7 @@
       </article>
       <article class="slide" id="panel-analog">
         <a class="capture" title="Open full capture" data-view data-caption="Polyphonic instruments · Analog CV" href="guide/assets/poly-analog.webp"><span class="window"><img loading="lazy" width="1410" height="1059" src="guide/assets/poly-analog.webp" alt="Analog pitch input and master voice selection in Poly groups"></span><span class="enlarge">Enlarge view</span></a>
-        <div class="slide-note"><h3>Take one pitch and gate to the rack</h3><p>With the 3.04+c2 firmware, a single 1 V/oct input and a gate at the master can play the group. Each strike captures pitch for the next voice. Earlier notes can keep fading while a new one starts.</p><p>Save the input, playable range and register tracking with the preset.</p><a class="detail-link" href="guide/index.html#analog">Patch a group on A8 →</a></div>
+        <div class="slide-note"><h3>Take one pitch and gate to the rack</h3><p>With firmware 3.04+c2 or later, a single 1 V/oct input and a gate at the master can play the group. Each strike captures pitch for the next voice. Earlier notes can keep fading while a new one starts.</p><p>Save the input, playable range and register tracking with the preset.</p><a class="detail-link" href="guide/index.html#analog">Patch a group on A8 →</a></div>
       </article>
     </div>
   </div>
@@ -155,8 +155,8 @@
         <button role="tab" id="tab-fx" aria-controls="panel-fx" aria-selected="false">Mix FX</button>
       </div>
       <article class="slide" id="panel-playback">
-        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Loop editing" href="guide/assets/whole.webp"><span class="window" style="aspect-ratio:1110/935"><img loading="lazy" width="2340" height="2055" src="guide/assets/whole.webp" alt="Samples workspace with four zones, sample and loop boundaries, channel tabs and folder validation" style="position:absolute;width:140.5405%;left:-37.9279%;top:-25.2406%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
-        <div class="slide-note"><h3>Find the join by ear</h3><p>Zoom into a transient, nudge either edge to a zero crossing or match the opposite boundary. Trim with markers, or crop before the start, after the end or both and save a WAV.</p><p>Latch playback to move a Scrub loop by hand. ScrIn plays the attack first. Ping-pong reverses travel at the boundaries.</p><a class="detail-link" href="guide/index.html#seam">Find a clean loop join →</a></div>
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Loop Boundaries in Mask mode" href="guide/assets/loop-mask.webp"><span class="window" style="aspect-ratio:1710/1080"><img loading="lazy" width="1710" height="1080" src="guide/assets/loop-mask.webp" alt="Mask shortens the audible loop at Sample End. Amber shows the part that repeats."></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Hear what happens at the edge</h3><p>Move a Scrub loop across Sample End. Mask shortens the repeat as you move. Clamp keeps the loop inside the sample. Free lets a captured loop travel across the file. Native keeps the original behavior.</p><p>Use the amber markers to see what plays when the range changes. Press <a href="guide/index.html#loop-shortcut">Command+Return</a> to start, release or stop. Zoom in to <a href="guide/index.html#seam">fine-tune the join</a>.</p><a class="detail-link" href="guide/index.html#loop-boundaries">Compare the four modes →</a></div>
       </article>
       <article class="slide" id="panel-fill">
         <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Fill zones" href="guide/assets/fill.webp"><span class="window"><img loading="lazy" width="1143" height="804" src="guide/assets/fill.webp" alt="Folder picker with current samples, proposed assignments and a pin for each zone"></span><span class="enlarge">Enlarge view</span></a>
@@ -167,8 +167,8 @@
         <div class="slide-note"><h3>Give repeated hits some movement</h3><p>Turn one snare into several playable zones with small differences in pitch, level or both. They can all share the same WAV.</p><p>For existing material, randomize zone pitch or channel envelope times within limits you choose. Compare the proposed settings before applying them.</p><a class="detail-link" href="guide/index.html#randomize">Preview a random edit →</a></div>
       </article>
       <article class="slide" id="panel-pitch">
-        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Pitch &amp;amp; Speed" href="guide/assets/pitch.webp"><span class="window" style="aspect-ratio:762/507"><img loading="lazy" width="2340" height="2055" src="guide/assets/pitch.webp" alt="Pitch, FM and playback speed controls" style="position:absolute;width:204.7244%;left:-56.8241%;top:-65.2860%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
-        <div class="slide-note"><h3>Keep the beat as pitch changes</h3><p>Play a melody on a drum loop. Fixed Speed keeps its duration steady. Follow Pitch lets its rate change with each note. Time Lock fits rhythmic material to a beat count and tempo source.</p><p>For close listening, slow the desktop audition separately and keep the pitch steady.</p><a class="detail-link" href="guide/index.html#speed">Explore Speed and Time Lock →</a></div>
+        <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Channel tuning and playback speed" href="guide/assets/tune-source.webp"><span class="window" style="aspect-ratio:1260/786"><img loading="lazy" width="1260" height="1254" src="guide/assets/tune-source.webp" alt="An A4 recording tuned to A5 at 880 Hz, with octave buttons and playback speed controls below"></span><span class="enlarge">Enlarge view</span></a>
+        <div class="slide-note"><h3>Choose the note you want to hear</h3><p>For a recording, enter its original note. Vinculum finds the pitch of a recognized single cycle automatically. Choose a target note or jump an octave. Saving the preset takes the new channel pitch to A8, with each zone’s offset intact.</p><p>Use <a href="guide/index.html#speed">Speed and Time Lock</a> to keep a drum loop in time as its pitch changes.</p><a class="detail-link" href="guide/index.html#sample-tuning">Tune a sample by note →</a></div>
       </article>
       <article class="slide" id="panel-envelope">
         <a class="capture" title="Open full capture" data-view data-caption="Sample editor · Envelope &amp;amp; Tone" href="guide/assets/tone.webp"><span class="window" style="aspect-ratio:762/507"><img loading="lazy" width="2340" height="2055" src="guide/assets/tone.webp" alt="Envelope graph, attack and release controls in the channel editor" style="position:absolute;width:204.7244%;left:-56.8241%;top:-65.2860%;max-width:none;height:auto"></span><span class="enlarge">Enlarge view</span></a>
@@ -202,7 +202,7 @@
       <dl class="modes">
         <dt>Assemble a bank</dt><dd>Gather presets from several folders into numbered slots. Vinculum collects referenced WAVs, recipes and MIDI setups, resolves naming conflicts and checks memory. You can also exchange one preset as settings or a ZIP with samples.</dd>
         <dt>Update an existing bank</dt><dd>Preview additions, replacements and unchanged files. If you only edited a filter, the update can be just one preset. Other slots and unused files stay in place.</dd>
-        <dt>Bring panel edits home</dt><dd>Save on A8 and reopen the card from the recent folders list. With shared presets, group links and local overrides survive a save on 3.04+c2. Back up those changes before replacing a slot. An update writes the entire selected preset.</dd>
+        <dt>Bring panel edits home</dt><dd>Save on A8 and reopen the card from the recent folders list. With shared presets, group links and local overrides survive a save on 3.04+c2 or later. Back up those changes before replacing a slot. An update writes the entire selected preset.</dd>
       </dl>
       <a class="detail-link" href="guide/index.html#roundtrip">Move between Vinculum and A8 →</a>
     </div>
@@ -216,15 +216,21 @@
   <div class="wrap release-layout">
     <div>
       <p class="kicker">Download &amp; compatibility</p>
-      <h2 id="release-title">Vinculum 3.5<br>for Mac</h2>
+      <h2 id="release-title">Vinculum 3.5.1<br>for Mac</h2>
       <p class="mac-requirements">Requires a Mac with Apple silicon running macOS 15 (Sequoia) or later.</p>
-      <a class="button primary mac-download" href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.0/A8-Vinculum-3.5.0-macOS-arm64-notarized.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a>
-      <p class="download-details">Version 3.5.0 · ZIP · 12.5 MB<br>Signed and notarized · <a href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.0/A8-Vinculum-3.5.0-macOS-arm64-notarized.zip.sha256" download>SHA-256 checksum</a></p>
+      <a class="button primary mac-download" href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a>
+      <p class="download-details">Version 3.5.1 · ZIP · 12.6 MB<br>Signed and notarized · <a href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip.sha256" download>SHA-256 checksum</a></p>
+      <div class="manual-links" id="whats-new">
+        <h3>New in 3.5.1</h3>
+        <p><a href="guide/index.html#sample-tuning">Tune a channel by note</a> and jump between octaves. Try the four <a href="guide/index.html#loop-boundaries">Loop Boundaries modes</a> from Assimil8or 3.04+c3. Press <a href="guide/index.html#loop-shortcut">Command+Return</a> to start a loop, release it or stop its tail.</p>
+        <p><a href="https://github.com/vwal/a8-vinculum/releases/tag/v3.5.1">Full release notes</a> &nbsp;·&nbsp; <a href="https://github.com/vwal/a8-vinculum/releases">All versions</a></p>
+      </div>
       <div class="manual-links">
         <h3>Vinculum user guide</h3>
-        <p>Search the illustrated guide online or download the 80-page print edition.</p>
+        <p>The 85-page guide includes worked examples, illustrated controls and a shortcut reference for Mac and Windows.</p>
         <a class="button" href="guide/index.html">Read the guide</a>
-        <p><a href="guide/a8-vinculum-3.5-letter.pdf">US Letter PDF</a> &nbsp;·&nbsp; <a href="guide/a8-vinculum-3.5-a4.pdf">A4 PDF</a></p>
+        <p><a href="guide/a8-vinculum-3.5.1-letter.pdf">US Letter PDF</a> &nbsp;·&nbsp; <a href="guide/a8-vinculum-3.5.1-a4.pdf">A4 PDF</a></p>
+        <p><a href="https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/a8-vinculum-3.5.1-guide.zip">Download the offline guide</a> (ZIP). Includes the searchable guide and both PDFs. Unzip and open <strong>index.html</strong>.</p>
       </div>
     </div>
     <dl class="release-data">
@@ -233,6 +239,7 @@
       <dt id="firmware">Stock Assimil8or</dt><dd>Edit standard presets, samples, loops, zones and Locutus setups. Designer audio exports as ordinary WAVs. Keep to standard settings for playback on stock firmware.</dd>
       <dt>Custom 3.04+c1</dt><dd>Enable Extended functions for Scrub, Speed, Grain, Triggered AHD, filters, EQ, Mix FX and more. Use the legacy export when sending a newer shared preset to +c1.</dd>
       <dt>Custom 3.04+c2</dt><dd>Use the <a href="guide/index.html#compatibility">shared preset format</a> for group links, voice allocation, note tracking, MIDI mappings, MPE and Lift on A8. Hardware MIDI needs Locutus. Check the <a href="https://vwal.github.io/assimil8or-patcher/">firmware page</a> for the matching release.</dd>
+      <dt>Custom 3.04+c3</dt><dd>Match the <a href="guide/index.html#module-loops">Loop Boundaries</a> setting in Vinculum 3.5.1 and on A8 to hear the same behavior at the sample edges. The +c2 preset format still applies.</dd>
       <dt>On the module</dt><dd>Transfer banks on the front SD card. Use <a href="guide/index.html#module">Module Preferences</a> for global settings on the rear boot card, including pickup, display and scrub behavior. Check final levels, timing and CV routing on A8.</dd>
     </dl>
   </div>
