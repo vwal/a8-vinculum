@@ -12,9 +12,9 @@ Requires macOS 15 (Sequoia) or later. Unzip the download and drag **A8 Vinculum*
 
 ## Download for Windows
 
-**[Get A8 Vinculum for Windows from the Microsoft Store](https://apps.microsoft.com/store/detail/9MTRXPTQW3KV?cid=DevShareMCLPCS)** · Windows 11 x64
+**[Get A8 Vinculum 3.5.2 for Windows from the Microsoft Store](https://apps.microsoft.com/store/detail/9MTRXPTQW3KV?cid=DevShareMCLPCS)** · Windows 11 x64
 
-The Microsoft Store currently offers **3.5.1**. The same link will provide **3.5.2** once Microsoft publishes the update.
+Already installed Vinculum? Open the Microsoft Store and check for updates in your Library.
 
 ## [New in 3.5.2](https://github.com/vwal/a8-vinculum/releases/tag/v3.5.2)
 
