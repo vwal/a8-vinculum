@@ -6,7 +6,7 @@ A free preset editor, waveform designer and MIDI/MPE instrument for the Rossum E
 
 ## Download for Mac
 
-**[A8 Vinculum 3.5.1 for Apple silicon](https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip)** · [SHA-256 checksum](https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/A8-Vinculum-3.5.1-macOS-arm64-notarized.zip.sha256)
+**[A8 Vinculum 3.5.2 for Apple silicon](https://github.com/vwal/a8-vinculum/releases/download/v3.5.2/A8-Vinculum-3.5.2-macOS-arm64-notarized.zip)** · [SHA-256 checksum](https://github.com/vwal/a8-vinculum/releases/download/v3.5.2/A8-Vinculum-3.5.2-macOS-arm64-notarized.zip.sha256)
 
 Requires macOS 15 (Sequoia) or later. Unzip the download and drag **A8 Vinculum** into Applications. The app is Developer ID signed and notarized by Apple.
 
@@ -14,9 +14,15 @@ Requires macOS 15 (Sequoia) or later. Unzip the download and drag **A8 Vinculum*
 
 **[Get A8 Vinculum for Windows from the Microsoft Store](https://apps.microsoft.com/store/detail/9MTRXPTQW3KV?cid=DevShareMCLPCS)** · Windows 11 x64
 
-## [New in 3.5.1](https://github.com/vwal/a8-vinculum/releases/tag/v3.5.1)
+The Microsoft Store currently offers **3.5.1**. The same link will provide **3.5.2** once Microsoft publishes the update.
 
-Tune a channel by [source and target note](https://vwal.github.io/a8-vinculum/guide/#sample-tuning), audition the four [Loop Boundaries modes](https://vwal.github.io/a8-vinculum/guide/#loop-boundaries) from Assimil8or 3.04+c3 and use [Command+Return on Mac or Alt+Enter on Windows](https://vwal.github.io/a8-vinculum/guide/#loop-shortcut) to start, release or stop a loop. This release also fixes a crash when quitting during loop playback and improves held-button and keyboard handling.
+## [New in 3.5.2](https://github.com/vwal/a8-vinculum/releases/tag/v3.5.2)
+
+Watch both [Waveform Designer previews](https://vwal.github.io/a8-vinculum/guide/#live-edit) change as you drag Fold or Drive, even with audition stopped. Grab the slider dot to adjust a value, use **−** and **+** for small steps, or [reset a whole section](https://vwal.github.io/a8-vinculum/guide/#defaults) and restore it with one Undo. Dialogs now open on the display holding most of the main window.
+
+### [Previously in 3.5.1](https://github.com/vwal/a8-vinculum/releases/tag/v3.5.1)
+
+Tune a channel by [source and target note](https://vwal.github.io/a8-vinculum/guide/#sample-tuning), audition the four [Loop Boundaries modes](https://vwal.github.io/a8-vinculum/guide/#loop-boundaries) from Assimil8or 3.04+c3 and use [Command+Return on Mac or Alt+Enter on Windows](https://vwal.github.io/a8-vinculum/guide/#loop-shortcut) to start, release or stop a loop. Version 3.5.1 also fixed a crash when quitting during loop playback and improved held-button and keyboard handling.
 
 ## What you can do with Vinculum
 
@@ -28,7 +34,7 @@ Vinculum supports standard Assimil8or presets. For poly groups, octave tracking,
 
 ## User guide
 
-[Online guide](https://vwal.github.io/a8-vinculum/guide/) · [US Letter PDF](https://vwal.github.io/a8-vinculum/guide/a8-vinculum-3.5.1-letter.pdf) · [A4 PDF](https://vwal.github.io/a8-vinculum/guide/a8-vinculum-3.5.1-a4.pdf) · [Offline guide with both PDFs](https://github.com/vwal/a8-vinculum/releases/download/v3.5.1/a8-vinculum-3.5.1-guide.zip)
+[Online guide](https://vwal.github.io/a8-vinculum/guide/) · [US Letter PDF](https://vwal.github.io/a8-vinculum/guide/a8-vinculum-3.5.2-letter.pdf) · [A4 PDF](https://vwal.github.io/a8-vinculum/guide/a8-vinculum-3.5.2-a4.pdf) · [Offline guide with both PDFs](https://github.com/vwal/a8-vinculum/releases/download/v3.5.2/a8-vinculum-3.5.2-guide.zip)
 
 ## About this repository
 

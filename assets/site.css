@@ -118,7 +118,8 @@ h3 {font-size: 1.32rem; font-weight: 640; letter-spacing: -.045em; line-height: 
 .modes dd, .designer-figure figcaption, .release-data dd {color: var(--text)}
 .designer-figure figcaption {font-size: .91rem; margin-top: .7rem}
 .release-layout {display: grid; grid-template-columns: .78fr 1.32fr; gap: clamp(1.75rem,5vw,5.5rem)}
-.mac-download, .windows-download {gap: .55rem}
+.mac-download, .windows-download {gap: .55rem; text-align: center; line-height: 1.35}
+.mac-download small, .windows-download small {font-weight: 500; font-size: .82rem}
 .release .primary {margin-top: 1.25rem; min-width: min(14rem,100%); background: var(--accent); color: var(--active-ink)}
 .release .primary:hover {text-decoration: underline}
 .download-details {margin-top: .7rem; font-size: .9rem; line-height: 1.65; color: var(--quiet)}
