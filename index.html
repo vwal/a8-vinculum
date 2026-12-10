@@ -8,8 +8,9 @@
 <meta name="description" content="Download A8 Vinculum 3.5.1 for Windows 11 x64 and Apple silicon Macs running macOS 15 or later. Edit samples, browse 4,358 waveforms, play polyphonic MIDI and MPE, and transfer presets to the SD card.">
 <link rel="icon" href="assets/app-icon.png">
 <script src="assets/appearance.js"></script>
-<link rel="stylesheet" href="assets/site.css?v=windows-store">
+<link rel="stylesheet" href="assets/site.css?v=polyphony-video">
 <script defer src="assets/tour.js"></script>
+<script defer src="assets/video.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -91,7 +92,7 @@
   <div class="wrap">
     <p class="kicker">Polyphonic instruments</p>
     <h2 id="poly-title">Play a chord from a single cycle</h2>
-    <p class="section-intro">Turn a sustained sound into a group of up to eight mono voices or four stereo pairs. New notes rotate through available voices. Give the bass three voices and the lead five, or use all eight for one instrument. Try it on your computer, then use <a href="#firmware">custom firmware 3.04+c2 or later</a> for group playback on A8.</p>
+    <p class="section-intro">Turn a sustained sound into a group of up to eight mono voices or four stereo pairs. New notes rotate through available voices. Give the bass three voices and the lead five, or use all eight for one instrument. Try it on your computer, then use <a href="#firmware">custom firmware 3.04+c2 or later</a> for group playback on A8. <a href="#polyphony-video">Watch the setup walkthrough</a>.</p>
     <div class="tour">
       <div class="tour-controls" role="tablist" aria-label="Polyphonic instruments" hidden>
         <button role="tab" id="tab-groups" aria-controls="panel-groups" aria-selected="true">Poly groups</button>
@@ -250,6 +251,21 @@
       <dt>Custom 3.04+c3</dt><dd>Match the <a href="guide/index.html#module-loops">Loop Boundaries</a> setting in Vinculum 3.5.1 and on A8 to hear the same behavior at the sample edges. The +c2 preset format still applies.</dd>
       <dt>On the module</dt><dd>Transfer banks on the front SD card. Use <a href="guide/index.html#module">Module Preferences</a> for global settings on the rear boot card, including pickup, display and scrub behavior. Check final levels, timing and CV routing on A8.</dd>
     </dl>
+  </div>
+</section>
+<section class="section walkthrough" id="polyphony-video" aria-labelledby="video-title">
+  <div class="wrap walkthrough-layout">
+    <div>
+      <p class="kicker">Video walkthrough</p>
+      <h2 id="video-title">Set up polyphony in Vinculum</h2>
+      <p class="section-intro">Follow along as Ville sets up a polyphonic instrument in A8 Vinculum. For step-by-step instructions, see <a href="guide/index.html#groups">Poly groups in the user guide</a>.</p>
+      <a href="https://www.youtube.com/watch?v=us54GTDD318" target="_blank" rel="noopener noreferrer">Watch on YouTube <span aria-hidden="true">↗</span></a>
+      <p class="video-privacy" id="video-privacy">This page connects to YouTube only when you load the player.</p>
+    </div>
+    <div class="video-player" id="video-player">
+      <button class="button primary" id="load-video" type="button" aria-describedby="video-privacy" hidden><span aria-hidden="true">▶</span> Load video player</button>
+      <noscript><a class="button primary" href="https://www.youtube.com/watch?v=us54GTDD318">Watch on YouTube</a></noscript>
+    </div>
   </div>
 </section>
 </main>
